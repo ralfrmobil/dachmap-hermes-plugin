@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dachmap",
+  "version": "1.0.0",
+  "description": "Find places, plan cycling, hiking and driving routes with elevation, check terrain and line of sight, and create interactive map links via the public DACHmap MCP server.",
+  "author": {
+    "name": "Ralf Reifert",
+    "url": "https://www.dachmap.de/"
+  },
+  "homepage": "https://www.dachmap.de/ki-kartenassistent",
+  "repository": "https://github.com/ralfrmobil/dachmap-hermes-plugin",
+  "license": "MIT",
+  "keywords": ["maps", "routing", "hiking", "cycling", "elevation", "geocoding", "mcp", "germany", "austria", "switzerland"]
+}
